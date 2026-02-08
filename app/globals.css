@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --working-hours: #22c55e;
+  --non-working: #374151;
+  --golden-hours: #eab308;
+}
+
+.dark {
+  --working-hours: #16a34a;
+  --non-working: #1f2937;
+  --golden-hours: #ca8a04;
+}
